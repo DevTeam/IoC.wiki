@@ -44,7 +44,7 @@ class Event<T>
 
         Cache - uses cache to optimize a performance.
 
-And some others. For example, when feature **_"Cache"_** is enabled, _IoC_ containers works faster? but consumes more memory. Or another one feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [for example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
+And some others. For example, when feature **_"Cache"_** is enabled, _IoC_ containers works faster, but consumes more memory. Or another one feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [for example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
 
 ```csharp
 class EventRegistry : IEventRegistry, IDisposable
