@@ -1,1 +1,1 @@
-Welcome to the IoC wiki!
+Welcome to the DevTeam IoC wiki!
