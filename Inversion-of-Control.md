@@ -90,7 +90,7 @@ using (container.Configure().DependsOn<JsonConfiguration>(jsonConfigStr).Apply()
 }
 ```
 
-The **Json configuration** string:
+The **Json configuration** jsonConfigStr:
 ```json
 [
     // "Add reference to assembly ClassLibrary"
@@ -105,7 +105,7 @@ The **Json configuration** string:
 ]
 ```
 
-Code for **Contracts**:
+**Contracts**:
 ```csharp
 namespace ClassLibrary
 {
@@ -121,7 +121,7 @@ namespace ClassLibrary
 }
 ```
 
-Code for **Implementation**:
+**Implementation**:
 ```csharp
 namespace ClassLibrary
 {
