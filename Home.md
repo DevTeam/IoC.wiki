@@ -1,9 +1,9 @@
 Welcome to the DevTeam IoC wiki!
 
-[Inversion of Control](https://github.com/DevTeam/IoC/wiki/Inversion-of-Control)
+What is the [Inversion of Control](https://github.com/DevTeam/IoC/wiki/Inversion-of-Control)?
 
-[Features](https://github.com/DevTeam/IoC/wiki/Features)
+Some outstanding [features](https://github.com/DevTeam/IoC/wiki/Features).
 
-[Samples](https://github.com/DevTeam/IoC/wiki/Samples)
+Here is [several examples](https://github.com/DevTeam/IoC/wiki/Samples).
 
-[<img src="https://www.nuget.org/Content/Logos/nugetlogo.png" height="18"> packages]
+Start using via [<img src="https://www.nuget.org/Content/Logos/nugetlogo.png" height="18"> packages].
