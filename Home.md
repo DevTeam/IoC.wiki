@@ -6,4 +6,4 @@ Some outstanding [features](https://github.com/DevTeam/IoC/wiki/Features).
 
 Here are [several examples](https://github.com/DevTeam/IoC/wiki/Samples).
 
-Start using via [<img src="https://www.nuget.org/Content/Logos/nugetlogo.png" height="18"> packages].
+Start using [<img src="https://www.nuget.org/Content/Logos/nugetlogo.png" height="18"> packages].
