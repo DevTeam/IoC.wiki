@@ -38,7 +38,7 @@ class Event<T>
 
         Enumerables - supports resolving via IEnumerable<>.
 
-        Tasks - supports injection via Task.
+        Tasks - supports injection via Task<>.
 
         Resolvers - supports resolving via IResolver<>, IProvider<>, Func<>.
 
