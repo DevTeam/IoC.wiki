@@ -80,7 +80,7 @@ Enough with the **_HelloWorld_** and the **_Console_** and **_IConsole_**! Letâ€
 // Create the root container
 using (var container = new Container())
 // Appply the configuration from the json string
-using (container.Configure().DependsOn<JsonConfiguration>(jsonConfigStr).Apply())
+using (container.Configure().DependsOn<JsonConfiguration>(json).Apply())
 {
   // Resolve an instance implementing the interface "IHelloWorld"
   var helloWorld = container.Resolve().Instance<IHelloWorld>();
@@ -102,7 +102,7 @@ The [**Json configuration** json srting](https://github.com/DevTeam/IoC/blob/mas
 ]
 ```
 
-**Contracts**:
+[**Contracts**](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary):
 ```csharp
 namespace ClassLibrary
 {
@@ -118,7 +118,7 @@ namespace ClassLibrary
 }
 ```
 
-**Implementations**:
+[**Implementations**](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary):
 ```csharp
 namespace ClassLibrary
 {
