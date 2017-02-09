@@ -28,7 +28,7 @@ class Event<T>
 }
 ```
 
-* There is a kit of pluggable [features](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs) features:
+* There is a kit of pluggable [features](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
         ChildContainers - supports the resolving of child containers.
 
