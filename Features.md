@@ -1,6 +1,8 @@
 * .net core, .net framework 4.5 and higher, portable assemblies compatible
 
-* Supports injection of dependencies by:
+* supports the configuring of containers via files, attributes, fluent API
+
+* Supports injection of dependencies specified by:
 
         contract - interface/type or a set of interfaces/types
 
@@ -26,7 +28,7 @@ class Event<T>
 }
 ```
 
-* There is a kit of pluggable [features](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
+* There is a kit of pluggable [features](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs) features:
 
         ChildContainers - supports the resolving of child containers.
 
