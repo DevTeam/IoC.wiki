@@ -74,7 +74,7 @@ Enough with the **_HelloWorld_** and the **_Console_** and **_IConsole_**! Letâ€
 
 # [Hellow World](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld)
 
-**The entry point**:
+[**The entry point**](https://github.com/DevTeam/IoC/blob/master/Samples/HelloWorld/ConsoleApp/Program.cs):
 
 ```csharp
 // Create the root container
@@ -90,7 +90,7 @@ using (container.Configure().DependsOn<JsonConfiguration>(jsonConfigStr).Apply()
 }
 ```
 
-The **Json configuration** jsonConfigStr:
+The [**Json configuration** json srting](https://github.com/DevTeam/IoC/blob/master/Samples/HelloWorld/ClassLibrary/configuration.json):
 ```json
 [
     { "reference": "ClassLibrary" },
