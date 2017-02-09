@@ -97,8 +97,8 @@ The **Json configuration** jsonConfigStr:
 
     { "using": "ClassLibrary" },
 
-    { "Register": [ { "contract": [ "IConsole" ] } ], "AsAutowiring": "Console" },
-    { "Register": [ { "contract": [ "IHelloWorld" ] } ], "AsAutowiring": "HelloWorld" }
+    { "register": [ { "contract": [ "IConsole" ] } ], "autowiring": "Console" },
+    { "register": [ { "contract": [ "IHelloWorld" ] } ], "autowiring": "HelloWorld" }
 ]
 ```
 
