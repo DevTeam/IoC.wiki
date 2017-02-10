@@ -77,17 +77,15 @@ Enough with the **_HelloWorld_** and the **_Console_** and **_IConsole_**! Letâ€
 [**The entry point**](https://github.com/DevTeam/IoC/blob/master/Samples/HelloWorld/ConsoleApp/Program.cs):
 
 ```csharp
-// Create the root container
-using (var container = new Container())
-// Appply the configuration from the json string
-using (container.Configure().DependsOn<JsonConfiguration>(json).Apply())
-{
-  // Resolve an instance implementing the interface "IHelloWorld"
-  var helloWorld = container.Resolve().Instance<IHelloWorld>();
-  
-  // Run method to say "Hello"
-  helloWorld.SayHello();
-}
+            using (
+                var container = new Container()
+                .Configure()
+                .DependsOn<JsonConfiguration>(jsonConfigStr)
+                .Register().AsAutowiring(typeof(Program))
+                .Own())
+            {
+                container.Resolve().Instance<Program>();
+            }
 ```
 
 The [**Json configuration** json srting](https://github.com/DevTeam/IoC/blob/master/Samples/HelloWorld/ClassLibrary/configuration.json):
