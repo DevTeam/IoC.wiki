@@ -87,7 +87,7 @@ Enough with the **_HelloWorld_** and the **_Console_** and **_IConsole_**! Letâ€
                 .Configure()
                 .DependsOn<JsonConfiguration>(jsonConfigStr)
                 .Register().AsAutowiring(typeof(Program))
-                .Own())
+                .ToSelf())
             {
                 container.Resolve().Instance<Program>();
             }
