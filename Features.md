@@ -1,40 +1,40 @@
 * .NETStandard 1.0, .net core, .net framework 4.5 and higher, portable assemblies compatible
 
-* supports configuring of containers via files, attributes, fluent API
+* supports **configuring** of containers **via files, attributes, fluent API**
 
-* Supports injection of dependencies specified by:
+* Supports **injection** of dependencies specified by:
 
-        contract - on or more types
+        **contract** - on or more types
 
-        state - ordered type(s) of state
+        **state** - ordered type(s) of state
 
-        tag  - represented by the value(s)
+        **tag**  - represented by the value(s)
         
-* Supports a hierarchy of containers.
+* Supports a **hierarchy of containers**.
 
-* Fully extensible by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
+* **Fully extensible** by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
 
-* It is not necessary to have any additional references to _IoC_ libraries, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
+* It is **not necessary to have any additional references to _IoC_ libraries**, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
 
-* It provides an ability to use state during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
+* It provides **an ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
 
-* There is a kit of pluggable [features](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
+* There is a kit of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
-        ChildContainers - supports the resolving of child containers.
+        ChildContainers - supports the **resolving of child containers**.
 
-        Lifetimes - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState).
+        Lifetimes - **supports lifetimes** (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState).
 
-        Scopes - supports scopes (Internal, Global).
+        Scopes - **supports scopes** (Internal, Global).
 
-        KeyComaprers - supports key comparers (AnyTag, AnyState, AnyTagAnyState).
+        KeyComaprers - **supports key comparers** (AnyTag, AnyState, AnyTagAnyState).
 
-        Enumerables - supports resolving via IEnumerable<>.
+        Enumerables - supports **resolving via IEnumerable<>**.
 
-        Tasks - supports injection via Task<>.
+        Tasks - supports **injection via Task<>**.
 
-        Resolvers - supports resolving via IResolver<>, IProvider<>, Func<>.
+        Resolvers - supports **resolving via IResolver<>, IProvider<>, Func<>**.
 
-        Cache - uses cache to optimize a performance.
+        Cache - uses cache to **optimize a performance**.
 
 And some others. For example, when feature **_"Cache"_** is enabled, _IoC_ containers works faster, but consumes more memory. Or another one feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [for example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
 
