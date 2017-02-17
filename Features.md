@@ -4,11 +4,11 @@
 
 * Supports injection of dependencies specified by:
 
-        contract - interface/type or a set of interfaces/types
+        contract - on or more types
 
-        state - one or more ordered state types
+        state - ordered types of state
 
-        tag  - some "label" represented by the value of any type
+        tag  - some "label" represented by the value
         
 * Supports a hierarchy of containers.
 
