@@ -12,7 +12,7 @@
         
 * Supports a hierarchy of containers.
 
-* Fully extensible by registering an own implementation of some behavior described by the specific interface from [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
+* Fully extensible by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
 
 * It is not necessary to add any references to _IoC_ libraries, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
 
