@@ -16,17 +16,7 @@
 
 * It is not necessary to add any references to _IoC_ libraries, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
 
-* It provides an ability to use state during resolving. For example [class](https://github.com/DevTeam/IoC/blob/master/Samples/Events/ClassLibrary/Event.cs), has one dependency _"logger"_ and state _"data"_ that are injected via constructor.
-
-```csharp
-class Event<T>
-{
-        Event(
-            ILogger<Event<T>> logger,
-            T data)
-        { ... }
-}
-```
+* It provides an ability to use state during resolving. For [example][https://github.com/DevTeam/IoC/tree/master/Samples/Contacts)
 
 * There is a kit of pluggable [features](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
