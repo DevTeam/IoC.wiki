@@ -14,7 +14,7 @@
 
 * Fully extensible by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
 
-* It is not necessary to add any references to _IoC_ libraries, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
+* It is not necessary to have any additional references to _IoC_ libraries, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
 
 * It provides an ability to use state during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
 
