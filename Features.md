@@ -16,7 +16,7 @@
 
 * It is not necessary to add any references to _IoC_ libraries, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
 
-* It provides an ability to use state during resolving. For [example][https://github.com/DevTeam/IoC/tree/master/Samples/Contacts)
+* It provides an ability to use state during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts)
 
 * There is a kit of pluggable [features](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
