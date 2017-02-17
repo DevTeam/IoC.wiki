@@ -1,6 +1,6 @@
 * .NETStandard 1.0, .net core, .net framework 4.5 and higher, portable assemblies compatible
 
-* supports the configuring of containers via files, attributes, fluent API
+* supports configuring of containers via files, attributes, fluent API
 
 * Supports injection of dependencies specified by:
 
