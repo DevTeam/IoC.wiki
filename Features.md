@@ -6,9 +6,9 @@
 
         contract - on or more types
 
-        state - ordered types of state
+        state - ordered type(s) of state
 
-        tag  - some "label" represented by the value
+        tag  - represented by the value(s)
         
 * Supports a hierarchy of containers.
 
