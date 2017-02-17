@@ -1,5 +1,7 @@
 * .NETStandard 1.0, .net core, .net framework 4.5 and higher, portable assemblies compatible
 
+* Fast.
+
 * supports **configuring** of containers **via files, attributes, fluent API**
 
 * Supports **injection** of dependencies specified by:
@@ -20,21 +22,21 @@
 
 * There is a kit of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
-        ChildContainers - supports the **resolving of child containers**.
+        ChildContainers - supports the resolving of child containers.
 
-        Lifetimes - **supports lifetimes** (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState).
+        Lifetimes - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState).
 
-        Scopes - **supports scopes** (Internal, Global).
+        Scopes - supports scopes (Internal, Global).
 
-        KeyComaprers - **supports key comparers** (AnyTag, AnyState, AnyTagAnyState).
+        KeyComaprers - supports key comparers (AnyTag, AnyState, AnyTagAnyState).
 
-        Enumerables - supports **resolving via IEnumerable<>**.
+        Enumerables - supports resolving via IEnumerable<>.
 
-        Tasks - supports **injection via Task<>**.
+        Tasks - supports injection via Task<>.
 
-        Resolvers - supports **resolving via IResolver<>, IProvider<>, Func<>**.
+        Resolvers - supports resolving via IResolver<>, IProvider<>, Func<>.
 
-        Cache - uses cache to **optimize a performance**.
+        Cache - uses cache to optimize a performance.
 
 And some others. For example, when feature **_"Cache"_** is enabled, _IoC_ containers works faster, but consumes more memory. Or another one feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [for example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
 
