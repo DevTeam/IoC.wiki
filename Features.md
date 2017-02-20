@@ -2,7 +2,7 @@
 
 * Fast.
 
-* supports **configuring** of containers **via files, attributes, fluent API**
+* supports **configuring** of containers **via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API**
 
 * Supports **injection** of dependencies specified by:
 
