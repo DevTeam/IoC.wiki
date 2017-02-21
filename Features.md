@@ -34,7 +34,9 @@
 
         KeyComaprers - supports key comparers (AnyTag, AnyState, AnyTagAnyState).
 
-        Enumerables - supports resolving via IEnumerable<>.
+        Enumerables - supports resolving via IEnumerable<>. Resolve all elements of specified contract.
+
+        Observables - supports resolving via IObservable<>. Resolve all elements of specified contract.
 
         Tasks - supports injection via Task<>.
 
