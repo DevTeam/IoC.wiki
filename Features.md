@@ -1,8 +1,12 @@
-* .NETStandard 1.0, .net core, .net framework 4.5 and higher, portable assemblies compatible
+* .NETStandard 1.0, .net core, .net framework 4.5 and higher, .net portable
+
+* Simple. Supports fluent API.
 
 * Fast.
 
-* supports **configuring** of containers **via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API**. It is easy to ceate your own formats.
+* Easy to test.
+
+* Supports **configuring** of IoC containers via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API. Also it is easy to ceate your own formats.
 
 * Supports **injection** of dependencies specified by:
 
@@ -18,9 +22,9 @@
 
 * It is **not necessary to have any additional references to _IoC_ libraries**, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
 
-* It provides **an ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
+* It provides an **ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
 
-* There is a kit of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
+* There is a set of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
         ChildContainers - supports the resolving of child containers.
 
@@ -38,7 +42,7 @@
 
         Cache - uses cache to optimize a performance.
 
-And some others. For example, when feature **_"Cache"_** is enabled, _IoC_ containers works faster, but consumes more memory. Or another one feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [for example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
+And others. For example, when feature **_"Cache"_** is enabled, _IoC_ containers works faster (but consumes more memory). Or another one feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [for example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
 
 ```csharp
 class EventRegistry : IEventRegistry, IDisposable
