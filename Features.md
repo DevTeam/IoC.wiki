@@ -1,10 +1,10 @@
-* >= .NETStandard 1.0, .net core, .net framework 4.5, .net portable
+* >= .NETStandard 1.0, .net core 1.0/framework 4.5/portable
 
 * Simple. Supports fluent API.
 
 * Fast.
 
-* Easy to test.
+* Easiest way together TDD.
 
 * Supports **configuring** of IoC containers via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API. Also it is easy to ceate your own formats.
 
@@ -16,7 +16,7 @@
 
         **tag**  - represented by the value(s)
         
-* Supports a **hierarchy of containers**.
+* Supports **hierarchy of containers**.
 
 * **Fully extensible** by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
 
@@ -44,7 +44,7 @@
 
         Cache - uses cache to optimize a performance.
 
-And others. For example, when feature **_"Cache"_** is enabled, _IoC_ containers works faster (but consumes more memory). Or another one feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [for example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
+And others. For example the feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [see this code](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
 
 ```csharp
 class EventRegistry : IEventRegistry, IDisposable
