@@ -10,11 +10,11 @@
 
 * Supports DI specified by:
 
-        contract - on or more types
+        [contract](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContractKey.cs) - on or more types
 
-        state - ordered type(s) of state
+        [state](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IStateKey.cs) - ordered type(s) of state
 
-        tag  - represented by the value(s)
+        [tag](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ITagKey.cs)  - represented by the value(s)
         
 * Supports **hierarchy of containers**.
 
