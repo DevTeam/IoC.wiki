@@ -6,7 +6,7 @@
 
 * Easiest way for TDD.
 
-* Supports **configuring** of IoC containers via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API. Also it is easy to ceate your own formats.
+* Supports configuring of IoC containers via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API. Also it is easy to ceate your own formats.
 
 * Supports DI specified by:
 
