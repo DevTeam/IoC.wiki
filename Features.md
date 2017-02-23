@@ -1,14 +1,14 @@
-* .NETStandard 1.0, .net core 1.0/framework 4.5/portable and higher
+* Supports .NETStandard 1.0 and higher, .net core 1.0/framework 4.5/portable and higher.
 
 * Simple. Supports fluent API.
 
 * Fast.
 
-* Easiest way together TDD.
+* Easiest way for TDD.
 
 * Supports **configuring** of IoC containers via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API. Also it is easy to ceate your own formats.
 
-* Supports **injection** of dependencies specified by:
+* Supports DI specified by:
 
         **contract** - on or more types
 
