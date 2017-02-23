@@ -44,24 +44,4 @@
 
         Cache - uses cache to optimize a performance.
 
-And others. For example the feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx), [see this code](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs):
-
-```csharp
-class EventRegistry : IEventRegistry, IDisposable
-{
-    EventRegistry(
-        Task<IResolver> resolver,
-        Task<IEventBroker> eventBroker,
-        ...)
-        {
-            logResolver.Start();
-            resolver.Start();
-            
-            resolver.Wait();
-            eventBroker.Wait();
-            
-            _resolver = resolver.Result;            
-            _eventBroker = eventBroker.Result;
-        }
-}
-```
+And others. For [example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs) the feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx).
