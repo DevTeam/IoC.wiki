@@ -10,11 +10,11 @@
 
 * Supports DI specified by:
 
-        **contract** - on or more types
+        contract - on or more types
 
-        **state** - ordered type(s) of state
+        state - ordered type(s) of state
 
-        **tag**  - represented by the value(s)
+        tag  - represented by the value(s)
         
 * Supports **hierarchy of containers**.
 
