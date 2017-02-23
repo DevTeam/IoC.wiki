@@ -10,11 +10,11 @@
 
 * Supports DI specified by:
 
-        [contract](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContractKey.cs) - on or more types
+    [contract](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContractKey.cs) - on or more types
 
-        [state](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IStateKey.cs) - ordered type(s) of state
+    [state](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IStateKey.cs) - ordered type(s) of state
 
-        [tag](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ITagKey.cs)  - represented by the value(s)
+    [tag](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ITagKey.cs)  - represented by the value(s)
         
 * Supports **hierarchy of containers**.
 
@@ -26,23 +26,23 @@
 
 * There is a set of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
-        ChildContainers - supports the resolving of child containers.
+    **Child containers** - supports the resolving of child containers.
 
-        Lifetimes - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState).
+    **Lifetimes** - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState).
 
-        Scopes - supports scopes (Internal, Global).
+    **Scopes** - supports scopes (Internal, Global).
 
-        KeyComaprers - supports key comparers (AnyTag, AnyState, AnyTagAnyState).
+    **Key comaprers** - supports key comparers (AnyTag, AnyState, AnyTagAnyState).
 
-        Enumerables - supports resolving via IEnumerable<>. Resolve all elements of specified contract.
+    **Enumerables** - supports resolving via IEnumerable<>. Resolve all elements of specified contract.
 
-        Observables - supports resolving via IObservable<>. Resolve all elements of specified contract.
+    **Observables** - supports resolving via IObservable<>. Resolve all elements of specified contract.
 
-        Tasks - supports injection via Task<>.
+    **Tasks** - supports injection via Task<>.
 
-        Resolvers - supports resolving via IResolver<>, IProvider<>, Func<>.
+    **Resolvers** - supports resolving via IResolver<>, IProvider<>, Func<>.
 
-        Cache - uses cache to optimize a performance.
+    **Cache** - uses cache to optimize a performance.
 
 And others. For [example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs) the feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx).
 ```csharp
