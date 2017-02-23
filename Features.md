@@ -1,4 +1,4 @@
-* >= .NETStandard 1.0, .net core 1.0/framework 4.5/portable
+* .NETStandard 1.0, .net core 1.0/framework 4.5/portable and higher
 
 * Simple. Supports fluent API.
 
