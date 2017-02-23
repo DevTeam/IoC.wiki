@@ -4,3 +4,4 @@
 * [Contacts](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts) - state to resolve instance.
 * [Traffic Lights](https://github.com/DevTeam/IoC/tree/master/Samples/TrafficLights) - using tags and states.
 * [Events](https://github.com/DevTeam/IoC/tree/master/Samples/Events) - enumerable and many other features.
+* [Test Tool](https://github.com/DevTeam/TestTool)
