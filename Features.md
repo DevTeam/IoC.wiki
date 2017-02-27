@@ -26,7 +26,7 @@
 
 * There is a set of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
-    **Child containers** - supports the resolving of child containers. It is possibel to use your own implementation of [IContainer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContainer.cs).
+    **Child containers** - supports the resolving of child containers. It is possible to use your own implementation of [IContainer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContainer.cs).
 
     **Lifetimes** - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState). It is easy to extend by implementing [ILifetime](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ILifetime.cs).
 
