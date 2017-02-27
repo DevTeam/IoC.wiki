@@ -26,13 +26,13 @@
 
 * There is a set of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
-    **Child containers** - supports the resolving of child containers.
+    **Child containers** - supports the resolving of child containers. Could support own implementation of [IContainer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContainer.cs).
 
-    **Lifetimes** - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState). It is easy to extend by overriding [ILifetime](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ILifetime.cs).
+    **Lifetimes** - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState). It is easy to extend by implementing [ILifetime](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ILifetime.cs).
 
-    **Scopes** - supports scopes (Internal, Global).
+    **Scopes** - supports scopes (Internal, Global). It is easy to extend by implementing [IScope](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IScope.cs).
 
-    **Key comaprers** - supports key comparers (AnyTag, AnyState, AnyTagAnyState).
+    **Key comaprers** - supports key comparers (AnyTag, AnyState, AnyTagAnyState). It is easy to extend by implementing [IKeyComparer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IKeyComparer.cs).
 
     **Enumerables** - supports resolving via IEnumerable<>. Resolve all elements of specified contract.
 
