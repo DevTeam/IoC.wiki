@@ -28,7 +28,7 @@
 
     **Child containers** - supports the resolving of child containers.
 
-    **Lifetimes** - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState).
+    **Lifetimes** - supports lifetimes (Singleton, AutoDisposing, PerContainer, PerResolve, PerThread, PerState). It is easy to extend by overriding [ILifetime](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ILifetime.cs).
 
     **Scopes** - supports scopes (Internal, Global).
 
