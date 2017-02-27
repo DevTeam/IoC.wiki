@@ -6,7 +6,15 @@
 
 * Easiest way for TDD.
 
-* Supports configuring of IoC containers via [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld), [compiled-on-demand CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig) configuration files, attributes, fluent API. Also it is easy to ceate your own formats.
+* Supports configuring of IoC containers via:
+
+    Fluent API
+
+    Aspect-oriented (attributes)
+
+    [Compiled-on-demand CSharp](https://github.com/DevTeam/IoC/tree/master/Samples/CSharpConfig)
+
+    [Json](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld). For this case it is **not necessary to have any additional references to _IoC_ libraries**, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all. It is easy to create your own formats.
 
 * Supports DI specified by:
 
@@ -19,8 +27,6 @@
 * Supports **hierarchy of containers**.
 
 * **Fully extensible** by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
-
-* It is **not necessary to have any additional references to _IoC_ libraries**, thus nearly any code could work according to _IoC_ pattern without any additional changes. For example, [this sample project](https://github.com/DevTeam/IoC/tree/master/Samples/HelloWorld/ClassLibrary) does not know about _IoC_ at all.
 
 * It provides an **ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
 
