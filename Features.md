@@ -48,8 +48,6 @@
 
     **Resolvers** - supports resolving via IResolver<>, IProvider<>, Func<>.
 
-    **Cache** - uses cache to optimize a performance.
-
     And others. For [example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs) the feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx).
 ```csharp
         public EventRegistry(
