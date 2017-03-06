@@ -26,6 +26,8 @@
         
 * Supports **hierarchy of containers**.
 
+* Each registration could be removed, so each container could be reused.
+
 * **Fully extensible** by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts).
 
 * It provides an **ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
