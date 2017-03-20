@@ -4,6 +4,8 @@
 
 * Fast.
 
+* Supports constructor/property/method injection.
+
 * Easiest way for TDD.
 
 * Supports configuring of IoC containers via:
