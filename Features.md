@@ -30,7 +30,7 @@
 
 * Each registration could be removed, so each container could be reused.
 
-* **Fully extensible** by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts), also supports custom IoC containers, implementing from the [interface IContainer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContainer.cs).
+* **Fully extensible** by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts), also supports custom IoC containers, implementing the [interface IContainer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContainer.cs).
 
 * It provides an **ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
 
