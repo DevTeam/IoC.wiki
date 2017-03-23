@@ -1,8 +1,3 @@
-* Supports:
-   * .NET 3.5+
-   * .NET Core 1.0+
-   * .NET Standard 1.0+
-
 * Simple - supports fluent API.
 
 * Fast - much faster than most other IoC containers.
