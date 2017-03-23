@@ -1,4 +1,7 @@
-* Supports .NETStandard 1.0 and higher, .net core 1.0/framework 4.5/portable and higher.
+* Supports:
+   * .NET 3.5+
+   * .NET Core 1.0+
+   * .NET Standard 1.0+
 
 * Simple - supports fluent API.
 
