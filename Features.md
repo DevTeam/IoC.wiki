@@ -1,12 +1,14 @@
 * Supports .NETStandard 1.0 and higher, .net core 1.0/framework 4.5/portable and higher.
 
-* Simple. Supports fluent API.
+* Simple - supports fluent API.
 
-* Fast.
+* Fast - much faster than most other IoC containers.
 
 * Supports constructor/property/method injection.
 
-* Easiest way for TDD.
+* Easiest way for TDD - it is easy to wrire unit tests.
+
+* Provides an **ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
 
 * Supports configuring of IoC containers via:
 
@@ -22,17 +24,15 @@
 
     [contract](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContractKey.cs) - on or more types
 
-    [state](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IStateKey.cs) - ordered type(s) of state
+    [state](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IStateKey.cs) - ordered type(s) of states
 
-    [tag](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ITagKey.cs)  - represented by the value(s)
+    [tag](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/ITagKey.cs)  - represented by the tag value(s)
         
 * Supports **hierarchy of containers**.
 
 * Each registration could be removed, so each container could be reused.
 
-* **Fully extensible** by overriding implementations of behaviors described via the interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts), also supports custom IoC containers, implementing the [interface IContainer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContainer.cs).
-
-* It provides an **ability to use states** during resolving. For [example](https://github.com/DevTeam/IoC/tree/master/Samples/Contacts).
+* **Fully extensible** by own implementations of interfaces in the [contracts assembly](https://github.com/DevTeam/IoC/tree/master/DevTeam.IoC.Contracts), also supports custom IoC containers, implementing the [interface IContainer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IContainer.cs).
 
 * There is a set of **pluggable** [**features**](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/Wellknown.cs):
 
@@ -44,13 +44,13 @@
 
     **Key comparers** - supports key comparers (AnyTag, AnyState, AnyTagAnyState). It is easy to extend by implementing [IKeyComparer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IKeyComparer.cs).
 
-    **Enumerables** - supports resolving via IEnumerable<>. Resolve all elements of specified contract.
+    **Enumerables** - supports a resolving via IEnumerable<>. Resolve all elements of specified contract.
 
-    **Observables** - supports resolving via IObservable<>. Resolve all elements of specified contract.
+    **Observables** - supports a resolving via IObservable<>. Resolve all elements of specified contract.
 
-    **Tasks** - supports injection via Task<>.
+    **Tasks** - supports an injection via Task<>.
 
-    **Resolvers** - supports resolving via IResolver<>, IProvider<>, Func<>.
+    **Resolvers** - supports a resolving via IResolver<>, IProvider<>, Func<>.
 
     And others. For [example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs) the feature **_"Tasks"_** allows injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx).
 ```csharp
