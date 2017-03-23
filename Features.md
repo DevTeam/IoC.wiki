@@ -42,7 +42,7 @@
 
     **Scopes** - supports scopes (Internal, Global). It is easy to extend by implementing [IScope](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IScope.cs).
 
-    **Key comaprers** - supports key comparers (AnyTag, AnyState, AnyTagAnyState). It is easy to extend by implementing [IKeyComparer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IKeyComparer.cs).
+    **Key comparers** - supports key comparers (AnyTag, AnyState, AnyTagAnyState). It is easy to extend by implementing [IKeyComparer](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Contracts/IKeyComparer.cs).
 
     **Enumerables** - supports resolving via IEnumerable<>. Resolve all elements of specified contract.
 
