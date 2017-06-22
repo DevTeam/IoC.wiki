@@ -48,7 +48,7 @@
 
     **Tasks** - supports an injection via Task<>.
 
-    **Resolvers** - supports a resolving via IResolver<>, IProvider<>, Func<>.
+    **Resolvers** - supports a resolving via IResolver<...>, IProvider<...>, Func<...>, Lazy<T>.
 
     And others. For [example](https://github.com/DevTeam/IoC/blob/master/DevTeam.IoC.Tests.Models/EventRegistry.cs) the feature **Tasks** allows an injection of [tasks](https://msdn.microsoft.com/en-us/library/dd537609(v=vs.110).aspx).
 ```csharp
